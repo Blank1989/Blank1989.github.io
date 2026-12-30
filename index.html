@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>EU &amp; Italy Business APIs — Luca Bianchini</title>
-<meta name="description" content="Eight small, focused APIs for European business data by Luca Bianchini: EU VAT (VIES), IBAN, Italian codice fiscale, working days, FatturaPA recipient codes, Italian fuel prices and late-payment interest. Free tier on RapidAPI, MCP servers for AI agents, an Excel due-date kit, an Apify Actor and local SEO/presentation services.">
+<meta name="description" content="Nine small, focused APIs for European business data by Luca Bianchini: EU VAT (VIES), IBAN, Italian codice fiscale, working days, FatturaPA recipient codes, Italian fuel prices and late-payment interest. Free tier on RapidAPI, MCP servers for AI agents, an Excel due-date kit, an Apify Actor and local SEO/presentation services.">
 <link rel="canonical" href="https://blank1989.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="EU &amp; Italy Business APIs — Luca Bianchini">
-<meta property="og:description" content="Eight focused APIs for EU/Italian business checks, free tier on RapidAPI, with Postman collection and MCP servers for AI agents.">
+<meta property="og:description" content="Nine focused APIs for EU/Italian business checks, free tier on RapidAPI, with Postman collection and MCP servers for AI agents.">
 <meta property="og:url" content="https://blank1989.github.io/">
 <style>
   :root{--bg:#f7f8fa;--card:#fff;--text:#17202b;--muted:#52606f;--line:#dde3ea;--accent:#0b5cad;--accent-soft:#e8f1fa;--code-bg:#101820;--code:#d7e6f5}
@@ -53,10 +53,9 @@
 <header>
   <p class="kicker">Luca Bianchini · APIs &amp; MCP</p>
   <h1>EU &amp; Italy Business APIs</h1>
-  <p class="lead">Eight small, focused APIs for the checks European invoicing and business
+  <p class="lead">Nine small, focused APIs for the checks European invoicing and business
   software runs every day: EU VAT on VIES, IBAN validation, Italian codice fiscale,
-  working days, FatturaPA recipient codes, fuel prices in Italy and statutory
-  late-payment interest. Every API has a <strong>free tier of 500 requests/month</strong>
+  working days, FatturaPA recipient codes, fuel prices in Italy, statutory late-payment interest and Italian professional invoice totals. Every API has a <strong>free tier of 500 requests/month</strong>
   on RapidAPI — subscribe free, copy your key, send it as the
   <code>x-rapidapi-key</code> header with the API host.</p>
   <div class="cta">
@@ -68,7 +67,7 @@
 </header>
 
 <main>
-<h2>The eight APIs</h2>
+<h2>The nine APIs</h2>
 <p class="sub">Example calls below use each API's real parameters and RapidAPI host.
 Replace <code>YOUR_RAPIDAPI_KEY</code> with your free key.</p>
 
@@ -147,6 +146,14 @@ Replace <code>YOUR_RAPIDAPI_KEY</code> with your free key.</p>
     <code>GET /due-date?invoiceDate=2026-12-01&amp;termsDays=30&amp;endOfMonth=true</code></p>
   </article>
 
+  <article class="card">
+    <span class="tag">Fattura professionista</span>
+    <h3><a href="https://rapidapi.com/bianchiniluka/api/italy-professional-invoice-totals-api">Italy Professional Invoice Totals API</a></h3>
+    <p>Italian professional invoice totals: compenso, cassa previdenziale, rivalsa INPS, IVA, ritenuta d'acconto, imposta di bollo, split payment and netto a pagare, including the fee needed for a target net.</p>
+    <p class="example"><code>GET /calculate?fee=1000&amp;professionalFundRate=4&amp;vatRate=22&amp;withholdingRate=20</code><br>
+    <code>GET /from-net?netPayable=1000&amp;professionalFundRate=4&amp;vatRate=22&amp;withholdingRate=20</code></p>
+  </article>
+
 </div>
 
 <h2 id="mcp">Use them from AI agents (MCP)</h2>
@@ -196,13 +203,13 @@ late-payment interest, and a combined customer check for invoicing.</p>
 </div>
 
 <h2>Try them quickly</h2>
-<p class="sub">A ready-to-run Postman collection covers all eight APIs, and the GitHub
+<p class="sub">A ready-to-run Postman collection covers the APIs, and the GitHub
 examples repo has curl / JavaScript / Python snippets with the real parameters.</p>
 <ul class="links">
   <li><a href="https://www.postman.com/eu-italy-business-apis/eu-italy-business-apis/collection/2lz25ci/eu-italy-business-apis-by-luca-bianchini">Postman collection — EU &amp; Italy Business APIs by Luca Bianchini</a>
   <span>· fork it, set the <code>rapidapiKey</code> variable to your free RapidAPI key, run an example</span></li>
   <li><a href="https://github.com/Blank1989/eu-compliance-api-examples">GitHub — eu-compliance-api-examples</a>
-  <span>· examples for all eight APIs, plus an n8n template</span></li>
+  <span>· examples for the APIs, plus an n8n template</span></li>
   <li><a href="https://dev.to/luca_bianchini_515fc277c5">dev.to — Luca Bianchini</a>
   <span>· articles on VIES VAT checks, FatturaPA codes, fuel prices and MCP</span></li>
   <li><a href="https://github.com/Blank1989">GitHub — Blank1989</a>
